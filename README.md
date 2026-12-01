@@ -8,7 +8,7 @@ next to **Logs** and **Web View**.
 
 ## Install
 
-1. Download [`dist/Haze Arcade.phext`](dist/Haze%20Arcade.phext).
+1. Download [Haze Arcade 1.3.0](releases/1.3.0/Haze%20Arcade.phext).
 2. In PhantomHaze open **Settings -> Extensions -> Import extension**, pick the file and click **Save**.
 3. Click **Haze Arcade** in the menu bar.
 
@@ -33,8 +33,8 @@ Re-importing a newer file updates the installed extension (same `meta.id`). The 
 ## How it fits into PhantomHaze
 
 PhantomHaze shows extension pages with WebView2's `NavigateToString`, which refuses documents over 2 MB, while the
-FT Games library is about 260 MB. So the `.phext` holds the arcade itself (the page, 31 small WebP thumbnails and
-two tiny fonts, about 370 KB) and downloads each game from `raw.githubusercontent.com` when it is played. Nothing is
+FT Games library is about 260 MB. So the `.phext` holds the arcade itself (the page, 33 small WebP thumbnails and
+two tiny fonts, about 400 KB) and downloads each game from `raw.githubusercontent.com` when it is played. Nothing is
 loaded from the ftgames.xyz website. Games need an internet connection.
 
 An extension page is an opaque, non-secure document without storage, and GitHub serves HTML, JavaScript and CSS as

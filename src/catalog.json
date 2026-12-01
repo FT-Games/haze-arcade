@@ -138,11 +138,11 @@
       "file": "farming_sim_19/index.html",
       "tw": true,
       "buttons": {
-        "home": false,
-        "instr": false
+        "home": true,
+        "instr": true
       },
       "instructions": null,
-      "bytes": 2249619,
+      "bytes": 2250918,
       "thumb": "farming-sim-19.webp"
     },
     {
@@ -555,6 +555,42 @@
       "instructions": "ragdoll_archers/instructions.html",
       "bytes": 3653340,
       "thumb": "ragdoll-archers.webp"
+    },
+    {
+      "title": "Fruit Clicker",
+      "description": "Pick apples to earn cash, then buy trees and orchards to keep the harvest growing.",
+      "genre": "Idle",
+      "difficulty": "Easy",
+      "href": "/fruit_clicker/",
+      "id": "fruit-clicker",
+      "kind": "ft",
+      "file": "fruit_clicker/index.html",
+      "tw": true,
+      "buttons": {
+        "home": true,
+        "instr": true
+      },
+      "instructions": "fruit_clicker/instructions.html",
+      "bytes": 13199954,
+      "thumb": "fruit-clicker.webp"
+    },
+    {
+      "title": "Soflo Wheelie Life",
+      "description": "Lift your front wheel and balance the throttle and brake to ride a wheelie through South Florida.",
+      "genre": "Sports",
+      "difficulty": "Medium",
+      "href": "/soflo_wheelie_life/",
+      "id": "soflo-wheelie-life",
+      "kind": "ft",
+      "file": "soflo_wheelie_life/index.html",
+      "tw": true,
+      "buttons": {
+        "home": true,
+        "instr": true
+      },
+      "instructions": "soflo_wheelie_life/instructions.html",
+      "bytes": 12385591,
+      "thumb": "soflo-wheelie-life.webp"
     },
     {
       "title": "Suggestion Box",
